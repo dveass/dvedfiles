@@ -1,371 +1,678 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>dved</title>
+  <title>dvedfiles</title>
+  <meta name="description"
+    content="Portfolio of DVEDFILES featuring motion graphics, video editing, kinetic typography, and personal creative works.">
 
-  <!-- Universal favicon support -->
-  <link rel="icon" href="favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Google Fonts: Archivo Black, Syne, Inter, Arimo (Hebrew Subset), and Chakra Petch -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Arimo:ital,wght@0,400..700;1,400..700&family=Chakra+Petch:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800;900&family=Syne:wght@700;800;900&display=swap"
+    rel="stylesheet">
 
-  <link rel="stylesheet" href="dved.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-  <!-- Top Header -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#">
-        <img class="logo" src="logo/logo.png" alt="My Logo">
-      </a>
+<body oncontextmenu="return false;">
 
-      <nav class="social">
-        <a href="https://www.tiktok.com/@dvedae" target="_blank" rel="noreferrer">TikTok</a>
-        <a href="https://www.instagram.com/imdved/" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="https://www.youtube.com/@Dved15" target="_blank" rel="noreferrer">YouTube</a>
-      </nav>
+  <!-- ========================================================
+       HERO HEADER (Dark Mode Chequered Pattern)
+       ======================================================== -->
+  <header class="hero-section" id="hero">
+    <div class="hero-content">
+      <!-- ========================================================
+           REPLACEABLE HERO PHOTO / BANNER (Text Removed)
+           Replace 'assets/images/hero-banner.png' or change src anytime
+           ======================================================== -->
+      <div class="hero-media-wrapper">
+        <img src="assets/images/dved-logo-original.png" alt="DVEDFILES — Motion Graphics & Video Editing Portfolio"
+          class="hero-banner-img" id="heroBannerImg" draggable="false" oncontextmenu="return false;">
+      </div>
     </div>
+
+    <!-- Scroll Down Prompt -->
+    <a href="#motion-graphics" class="scroll-prompt" id="scrollTrigger"
+      aria-label="Scroll down to Motion Graphics section">
+      <span class="scroll-text" id="scrollText">PLEASE SCROLL DOWN</span>
+      <span class="scroll-chevron" aria-hidden="true">
+        <svg width="14" height="9" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 2L9 10L17 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </span>
+    </a>
   </header>
 
-
-<section class="uop" aria-label="University Organization Project">
-  <h2 class="uop-title">University Organization Project</h2>
-
-  <div class="uop-stack">
-    <!-- 16:9 -->
-    <div class="uop-card uop-16x9 uop-video" data-video="video/wordmark.mp4">
-      <img class="uop-thumb" src="imagecard/fiesta.png" alt="Wordmark thumbnail">
-      <span class="uop-play">▶</span>
+  <main>
+    <!-- 2D Scroll & Mouse-Following Parallax Grid Background -->
+    <div class="portfolio-grid-bg" aria-hidden="true">
+      <div class="portfolio-grid-stage">
+        <div class="portfolio-grid-layer" id="portfolioGridLayer"></div>
+      </div>
     </div>
 
-    <!-- 16:9 -->
-    <div class="uop-card uop-16x9 uop-video" data-video="video/likha2.mp4">
-      <img class="uop-thumb" src="imagecard/lickha.png" alt="Likha thumbnail">
-      <span class="uop-play">▶</span>
-    </div>
+    <!-- ========================================================
+         SECTION 1: MOTION GRAPHICS & VIDEO EDITING (#131313 Background)
+         ======================================================== -->
+    <section class="portfolio-section" id="motion-graphics">
+      <div class="section-container">
 
-    <!-- 16:9 -->
-<a
-  class="uop-card uop-16x9 uop-fb"
-  href="https://www.facebook.com/reel/1684924145780657"
-  target="_blank"
-  rel="noopener"
->
-  <img
-    class="uop-thumb"
-    src="imagecard/vammmalentines.png"
-    alt="VAMMA Fiesta Reel"
-  >
-  <span class="uop-play">▶</span>
-</a>
+        <h2 class="section-heading">
+          <img src="assets/images/M&amp;V.png" alt="MOTION GRAPHICS &amp; VIDEO EDITING" class="section-heading-img"
+            draggable="false" oncontextmenu="return false;">
+          <span class="sr-only">MOTION GRAPHICS &amp; VIDEO EDITING</span>
+        </h2>
 
-
-
-
-    <!-- portrait -->
-    <div class="uop-card uop-842x1190 uop-video" data-video="video/POSTER .mp4">
-      <img class="uop-thumb" src="imagecard/poster.png" alt="Poster thumbnail">
-      <span class="uop-play">▶</span>
-    </div>
-  </div>
-</section>
-
-<div class="section-sep"></div>
-
-  <main class="container">
-    <!-- Title -->
-    <section class="hero">
-      <h1>Personal Projects</h1>
-    </section>
-
-    <!-- Grid -->
-    <section class="grid-wrap" aria-label="Portfolio Grid">
-      <div class="grid" id="grid">
-
-        <article class="tile"
-          data-video="video/righthere.mp4"
-          data-software-name="After Effects, Blender">
-
-          <div class="thumb">
-            <img src="imagecard/righthere.jpeg" alt="Promo Video 1"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
+        <!-- ITEM 01: 16:9 Widescreen -->
+        <article class="work-item widescreen-item">
+          <!-- 
+            [MEDIA SLOT 01 - 16:9 WIDESCREEN]
+            • REPLACE IMAGE: Change src="assets/images/motion-01.jpg" anytime
+            • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+            • PLAY BUTTON: Launches the video showcase player
+          -->
+          <div class="media-box aspect-16-9" data-slot="motion-01" data-video="assets/video/vammafiesta.mp4">
+            <img src="assets/images/fiesta.png" alt="VAMMA FIESTA 2025" class="media-thumb" loading="lazy"
+              draggable="false" oncontextmenu="return false;">
+            <button class="play-btn" type="button" aria-label="Play VAMMA FIESTA 2025 video">
+              <span class="play-btn-circle">
+                <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                </svg>
+              </span>
+              <span class="play-pulse-ring" aria-hidden="true"></span>
+            </button>
           </div>
-          <h3 class="card-title">Right Here</h3>
+          <div class="item-caption">
+            <div class="item-heading-row">
+              <h3 class="item-title">VAMMA FIESTA 2025</h3>
+              <span class="item-sep">-</span>
+              <span class="item-desc">MULTIMEDIA ARTS (MMA) Organization team called Visionary Associates of the
+                Multimedia Arts (VAMMA) seminar event.</span>
+            </div>
+            <p class="item-meta">Software - After Effects</p>
+          </div>
         </article>
 
-       <article class="tile"
-          data-video="video/takeurmaskoff.mp4"
-          data-software-name="After Effects, Blender">
-
-          <div class="thumb">
-            <img src="imagecard/takeyourmaskoff.jpg" alt="Promo Video 1"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
+        <!-- ITEM 02: 16:9 Widescreen -->
+        <article class="work-item widescreen-item">
+          <!-- 
+            [MEDIA SLOT 02 - 16:9 WIDESCREEN]
+            • REPLACE IMAGE: Change src="assets/images/motion-02.jpg" anytime
+            • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+            • PLAY BUTTON: Launches the video showcase player
+          -->
+          <div class="media-box aspect-16-9" data-slot="motion-02" data-video="assets/video/punlaranlikha.mp4">
+            <img src="assets/images/lickha.png" alt="Punlaran Likha 2025" class="media-thumb" loading="lazy"
+              draggable="false" oncontextmenu="return false;">
+            <button class="play-btn" type="button" aria-label="Play Punlaran Likha 2025 video">
+              <span class="play-btn-circle">
+                <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                </svg>
+              </span>
+              <span class="play-pulse-ring" aria-hidden="true"></span>
+            </button>
           </div>
-          <h3 class="card-title">Take your Mask off</h3>
+          <div class="item-caption">
+            <div class="item-heading-row">
+              <h3 class="item-title">punlaran likha 2025</h3>
+              <span class="item-sep">-</span>
+              <span class="item-desc">MULTIMEDIA ARTS (MMA) seminar.
+              </span>
+            </div>
+            <p class="item-meta">Software - After Effects</p>
+          </div>
         </article>
 
-        <article class="tile"
-          data-video="video/NewJeans.mp4"
-          data-software-name="After Effects">
-
-          <div class="thumb">
-            <img src="imagecard/newjeans.jpg" alt="Social Clip 2"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
+        <!-- ITEM 03: 16:9 Widescreen (Hyperlink to Website) -->
+        <article class="work-item widescreen-item">
+          <!-- 
+            [MEDIA SLOT 03 - 16:9 WIDESCREEN HYPERLINK]
+            • REPLACE LINK: Change href="https://example.com" anytime
+            • REPLACE IMAGE: Change src="assets/images/motion-03.jpg" anytime
+          -->
+          <a class="media-box aspect-16-9 link-media-box" href="https://www.facebook.com/share/v/1CDPBg1MBj/"
+            target="_blank" rel="noopener noreferrer" data-slot="motion-03"
+            aria-label="Visit VAMMAlentine’s website">
+            <img src="assets/images/vammmalentines.png" alt="VAMMAlentine’s" class="media-thumb"
+              loading="lazy" draggable="false" oncontextmenu="return false;">
+            <div class="play-btn link-badge" aria-hidden="true">
+              <span class="play-btn-circle">
+                <svg class="play-icon link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </span>
+            </div>
+          </a>
+          <div class="item-caption">
+            <div class="item-heading-row">
+              <h3 class="item-title">
+                <a href="https://www.facebook.com/share/v/1CDPBg1MBj/" target="_blank" rel="noopener noreferrer"
+                  class="item-title-link">VAMMAlentine’s</a>
+              </h3>
+              <span class="item-sep">-</span>
+              <span class="item-desc"> Visionary Associates of the Multimedia Arts (VAMMA) Valentine’s short
+                movie.</span>
+            </div>
+            <p class="item-meta">Software - Premiere Pro &amp; After Effects</p>
           </div>
-          <h3 class="card-title">NewJeans</h3>
         </article>
 
-        <article class="tile"
-          data-video="video/ThatsWhatIlike.mp4"
-          data-software-name="After Effects">
-
-          <div class="thumb">
-            <img src="imagecard/thatswhatilike.jpg" alt="Highlight Reel 3"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
+        <!-- ITEM 04: 9:16 Vertical -->
+        <article class="work-item vertical-item">
+          <!-- 
+            [MEDIA SLOT 04 - 9:16 VERTICAL]
+            • REPLACE IMAGE: Change src="assets/images/motion-04.jpg" anytime
+            • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+            • PLAY BUTTON: Launches the video showcase player
+          -->
+          <div class="media-box aspect-9-16" data-slot="motion-04" data-video="assets/video/POSTER.mp4">
+            <img src="assets/images/sinelik4.png" alt="sinelik4 — Sinelikha 2024 Poster" class="media-thumb"
+              loading="lazy" draggable="false" oncontextmenu="return false;">
+            <button class="play-btn" type="button" aria-label="Play sinelik4 video">
+              <span class="play-btn-circle">
+                <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                </svg>
+              </span>
+              <span class="play-pulse-ring" aria-hidden="true"></span>
+            </button>
           </div>
-          <h3 class="card-title">Thats Whats i Like</h3>
-        </article>
-
-        <article class="tile"
-          data-video="video/BedChem.mp4"
-          data-software-name="After Effects">
-
-          <div class="thumb">
-            <img src="imagecard/bedchem.jpeg" alt="Brand Video 4"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
+          <div class="item-caption">
+            <div class="item-heading-row">
+              <h3 class="item-title">sinelik4</h3>
+              <span class="item-sep">-</span>
+              <span class="item-desc">Sinelikha 2024 Poster.</span>
+            </div>
+            <p class="item-meta">Software - After Effects</p>
           </div>
-          <h3 class="card-title">Bed Chem</h3>
-        </article>
-
-        <article class="tile"
-          data-video="video/stillwithyou.mp4"
-          data-software-name="After Effects, Blender">
-
-          <div class="thumb">
-            <img src="imagecard/stillwithyou.jpeg" alt="Tutorial Clip 5"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
-          </div>
-          <h3 class="card-title">Still with you</h3>
-        </article>
-
-        <article class="tile"
-          data-video="video/SayYes.mp4"
-          data-software-name="Alight Motion, Avu">
-
-          <div class="thumb">
-            <img src="imagecard/sayyes.jpeg" alt="Short Form 6"
-                 onerror="this.src='imagecard/placeholder.jpg'">
-            <span class="play-icon">▶</span>
-          </div>
-          <h3 class="card-title">Say Yes</h3>
         </article>
       </div>
     </section>
 
+    <!-- ========================================================
+         SECTION 2: PERSONAL WORKS (#131313 Background)
+         ======================================================== -->
+    <section class="portfolio-section" id="personal-works">
+      <div class="section-container">
 
-    <div class="section-sep"></div>
+        <h2 class="section-heading">
+          <img src="assets/images/PERSONALWORK.png" alt="PERSONAL WORKS" class="section-heading-img" draggable="false"
+            oncontextmenu="return false;">
+          <span class="sr-only">PERSONAL WORKS</span>
+        </h2>
 
+        <div class="personal-grid">
 
-  <!-- Graphic  Design -->
-<section class="gd">
-  <h2 class="gd-title">Personal Graphic Design</h2>
+          <!-- GRID ITEM 01: Square 1:1 -->
+          <article class="grid-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 01 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/personal-01.jpg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-01" data-video="assets/video/righthere.mp4">
+              <img src="assets/images/righthere.jpeg" alt="RIGHT HERE" class="media-thumb" loading="lazy"
+                draggable="false" oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play RIGHT HERE video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">RIGHT HERE</h3>
+              </div>
+              <p class="item-meta">Software - After Effects &amp; Blender </p>
+            </div>
+          </article>
 
-  <div class="gd-stack">
-    <a class="gd-item" href="gd1.html">
-      <img src="image/1.png" alt="Hanni Design">
-      <span class="gd-hint">Click to see the image screenshots</span>
-    </a>
+          <!-- GRID ITEM 02: Square 1:1 -->
+          <article class="grid-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 02 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/personal-02.jpg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-02" data-video="assets/video/takeurmaskoff.mp4">
+              <img src="assets/images/takeyourmaskoff.jpg" alt="TAKE YOUR MASK OFF" class="media-thumb" loading="lazy"
+                draggable="false" oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play TAKE YOUR MASK OFF video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">TAKE YOUR MASK OFF</h3>
+              </div>
+              <p class="item-meta">Software - After Effects &amp; Blender</p>
+            </div>
+          </article>
 
-    <a class="gd-item" href="gd2.html">
-      <img src="image/2.png" alt="Beautiful Angel">
-      <span class="gd-hint">Click to see the image screenshots</span>
-    </a>
-  </div>
-</section>
+          <!-- GRID ITEM 03: Square 1:1 -->
+          <article class="grid-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 03 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/personal-03.jpg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-03" data-video="assets/video/NewJeans.mp4">
+              <img src="assets/images/newjeans.jpg" alt="NEWJEANS" class="media-thumb" loading="lazy"
+                draggable="false" oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play NEWJEANS video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">NEWJEANS</h3>
+              </div>
+              <p class="item-meta">Software - After Effects</p>
+            </div>
+          </article>
 
-<div class="section-sep"></div>
+          <!-- GRID ITEM 04: Square 1:1 -->
+          <article class="grid-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 04 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/personal-04.jpg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-04" data-video="assets/video/ThatsWhatIlike.mp4">
+              <img src="assets/images/thatswhatilike.jpg" alt="THAT'S WHAT I LIKE" class="media-thumb" loading="lazy"
+                draggable="false" oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play THAT'S WHAT I LIKE video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">THAT'S WHAT I LIKE</h3>
+              </div>
+              <p class="item-meta">Software - After Effects</p>
+            </div>
+          </article>
 
-  <section class="yt" aria-label="Social Accounts">
-  <h2 class="yt-title">Socials Accounts</h2>
+          <!-- GRID ITEM 05: Square 1:1 -->
+          <article class="grid-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 05 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/bedchem.jpeg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/BedChem.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-05" data-video="assets/video/BedChem.mp4">
+              <img src="assets/images/bedchem.jpeg" alt="BEDCHEM" class="media-thumb" loading="lazy"
+                draggable="false" oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play BEDCHEM video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">BEDCHEM</h3>
+              </div>
+              <p class="item-meta">Software - After Effects</p>
+            </div>
+          </article>
 
-  
- <a class="yt-banner" href="https://www.youtube.com/@Dved15" target="_blank" rel="noreferrer">
-  <div class="yt-banner-inner">
+          <!-- GRID ITEM 06: Square 1:1 -->
+          <article class="grid-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 06 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/personal-06.jpg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-06" data-video="assets/video/stillwithyou.mp4">
+              <img src="assets/images/stillwithyou.jpeg" alt="STILL WITH YOU" class="media-thumb" loading="lazy"
+                draggable="false" oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play STILL WITH YOU video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">STILL WITH YOU</h3>
+              </div>
+              <p class="item-meta">Software - After Effects &amp; Blender</p>
+            </div>
+          </article>
 
-    <!-- LEFT -->
-    <div class="yt-left">
-      <img class="yt-avatar" src="image/ytprofile.jpg" alt="dved profile">
+          <!-- GRID ITEM 07: Square 1:1 (Centered at bottom) -->
+          <article class="grid-item centered-bottom-item">
+            <!-- 
+              [MEDIA SLOT PERSONAL 07 - 1:1 SQUARE]
+              • REPLACE IMAGE: Change src="assets/images/personal-07.jpg" anytime
+              • REPLACE VIDEO: Change data-video="assets/video/takeyourmaskoff.mp4" anytime
+              • PLAY BUTTON: Launches the video showcase player
+            -->
+            <div class="media-box aspect-1-1" data-slot="personal-07" data-video="assets/video/SayYes.mp4">
+              <img src="assets/images/sayyes.jpeg" alt="Say Yes" class="media-thumb" loading="lazy" draggable="false"
+                oncontextmenu="return false;">
+              <button class="play-btn" type="button" aria-label="Play Say Yes video">
+                <span class="play-btn-circle">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 001.5.86l11.5-6.86a1 1 0 000-1.72L9.5 4.28A1 1 0 008 5.14z" />
+                  </svg>
+                </span>
+                <span class="play-pulse-ring" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="item-caption">
+              <div class="item-heading-row">
+                <h3 class="item-title">Say Yes</h3>
+              </div>
+              <p class="item-meta">Software - Alight Motion &amp; Avu</p>
+            </div>
+          </article>
 
-      <div class="yt-info">
-        <div class="yt-name">dved</div>
-        <div class="yt-meta">@Dved15 · <span class="yt-subs">1.02K Subscribers</span></div>
+        </div>
       </div>
-    </div>
+    </section>
+  </main>
 
-    <!-- RIGHT -->
-    <span class="yt-platform">YouTube</span>
+  <!-- ========================================================
+       FOOTER (About, Contact, End & Update Bands)
+       ======================================================== -->
+  <div class="footer-reveal-track" id="footerRevealTrack">
+    <footer class="site-footer" id="siteFooter">
+      <div class="about-grid-layer" id="aboutGridLayer" aria-hidden="true"></div>
+      <div class="about-falling-stage" id="aboutFallingStage" aria-hidden="true"></div>
+      <!-- Band 1: About -->
+      <section class="footer-band about-band" id="about" aria-labelledby="aboutHeading">
+      <div class="footer-band-inner">
+        <h2 class="about-heading about-reveal-item" id="aboutHeading" style="--about-delay: 0ms;">About</h2>
 
-  </div>
-</a>
+        <div class="about-columns">
+          <div class="about-col about-reveal-item" style="--about-delay: 90ms;">
+            <span class="about-label">Me</span>
+            <p class="about-value">Jerson Dave /<br>Dved</p>
+          </div>
+          <div class="about-col about-reveal-item" style="--about-delay: 180ms;">
+            <span class="about-label">Focus</span>
+            <p class="about-value">Motion Designer<br>&amp; Video Editor</p>
+          </div>
+          <div class="about-col about-reveal-item" style="--about-delay: 270ms;">
+            <span class="about-label">Formats</span>
+            <p class="about-value">Long-Form, Short-Form,<br>Motion Graphics, Edits</p>
+          </div>
+        </div>
 
-  <!-- Videos row (left/right scroll) -->
-  <div class="yt-row">
-    <button class="yt-nav yt-prev" type="button" aria-label="Previous">‹</button>
+        <div class="about-tools about-reveal-item" style="--about-delay: 360ms;">
+          <span class="about-label">Tools</span>
+          <p class="about-value">Adobe After Effects, Adobe Premiere Pro</p>
+        </div>
+      </div>
+    </section>
 
-    <div class="yt-scroll" id="ytScroll">
-      <a class="yt-card" data-yt="gwQj1u2NAxo" href="https://www.youtube.com/watch?v=gwQj1u2NAxo" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" alt="Video 1 thumbnail">
-        <span class="yt-play">▶</span>
-      </a>
+      <!-- Lower Drawer: Contact + End + Update -->
+      <div class="footer-lower-drawer" id="footerLowerDrawer">
+        <!-- Band 2: Contact -->
+        <section class="footer-band contact-band" id="contact" aria-labelledby="contactHeading">
+      <div class="contact-dots-layer" id="contactDotsLayer" aria-hidden="true"></div>
+      <div class="footer-band-inner">
+        <h2 class="contact-heading" id="contactHeading">Contact</h2>
+        <p class="contact-subtitle" id="contactSubtitle"
+          data-text="Got some ideas on your mind? Let's make it happen."
+          aria-label="Got some ideas on your mind? Let's make it happen.">
+          <span class="contact-subtitle-sizer" aria-hidden="true">Got some ideas on your mind? Let's make it happen.</span>
+          <span class="contact-subtitle-typed" id="contactSubtitleTyped" aria-hidden="true"></span>
+        </p>
 
-      <a class="yt-card" data-yt="qNuJIWSrB3E" href="https://www.youtube.com/watch?v=qNuJIWSrB3E" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" alt="Video 2 thumbnail">
-        <span class="yt-play">▶</span>
-      </a>
+        <div class="contact-bars">
+          <a href="mailto:dvedmailaep@gmail.com" class="contact-bar contact-bar-email" id="emailContactBtn"
+            data-copy="dvedmailaep@gmail.com">
+            <span class="contact-bar-label">Email</span>
+            <span class="contact-bar-value is-underlined" id="emailHandleValue">dvedmailaep@gmail.com</span>
+          </a>
 
-      <a class="yt-card" data-yt="CqPKlzNAJzM" href="https://www.youtube.com/watch?v=CqPKlzNAJzM" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" alt="Video 3 thumbnail">
-        <span class="yt-play">▶</span>
-      </a>
+          <button type="button" class="contact-bar contact-bar-discord" id="discordContactBtn"
+            data-copy="Davidkindahomeless"
+            data-preview-src="assets/images/discord-profile-mini.png"
+            data-preview-alt="Discord profile preview for dved (davidkindahomeless)"
+            aria-label="Copy Discord username Davidkindahomeless">
+            <span class="contact-bar-label">Discord</span>
+            <span class="contact-bar-value" id="discordHandleValue">Davidkindahomeless</span>
+          </button>
 
-      <a class="yt-card" data-yt="AqSaBmPD7CY" href="https://www.youtube.com/watch?v=AqSaBmPD7CY" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" alt="Video 4 thumbnail">
-        <span class="yt-play">▶</span>
-      </a>
+          <a href="https://www.instagram.com/imdved/" target="_blank" rel="noopener noreferrer"
+            class="contact-bar contact-bar-instagram"
+            data-preview-src="assets/images/instagram-profile-mini.png"
+            data-preview-alt="Instagram profile preview for dved (imdved)">
+            <span class="contact-bar-label">Instagram</span>
+            <span class="contact-bar-value">Imdved</span>
+          </a>
 
-      <a class="yt-card" data-yt="ExzOWpY5P5s" href="https://www.youtube.com/watch?v=ExzOWpY5P5s" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" alt="Video 5 thumbnail">
-        <span class="yt-play">▶</span>
-      </a>
+          <a href="https://www.tiktok.com/@dvedae" target="_blank" rel="noopener noreferrer"
+            class="contact-bar contact-bar-tiktok"
+            data-preview-src="assets/images/tiktok-profile-mini.png"
+            data-preview-alt="TikTok profile preview for dved (@dvedae)">
+            <span class="contact-bar-label">TikTok</span>
+            <span class="contact-bar-value">dvedae</span>
+          </a>
+        </div>
 
-      <a class="yt-card" data-yt="Sr1vQHVN4kQ" href="https://www.youtube.com/watch?v=Sr1vQHVN4kQ" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" alt="Video 6 thumbnail">
-        <span class="yt-play">▶</span>
-      </a>
-    </div>
-
-
-    <button class="yt-nav yt-next" type="button" aria-label="Next">›</button>
-  </div>
-</section>
-
-<section class="yt yt--tiktok" aria-label="TikTok Account">
-
-  <!-- TikTok Banner -->
-  <a class="yt-banner" href="https://www.tiktok.com/@dvedae" target="_blank" rel="noreferrer">
-    <div class="yt-banner-inner">
-      <div class="yt-left">
-        <img class="yt-avatar" src="image/hannig.jpg" alt="dvedae TikTok profile">
-        <div class="yt-info">
-          <div class="yt-name">dved</div>
-          <div class="yt-meta">@dvedae · <span class="yt-subs">943 Followers</span></div>
+        <div class="contact-meta-row">
+          <div class="contact-meta-item">
+            <span class="contact-meta-label">Based</span>
+            <span class="contact-meta-value">Philippines (GMT+8)</span>
+          </div>
+          <div class="contact-meta-item">
+            <span class="contact-meta-label">Time</span>
+            <span class="contact-meta-value" id="phLocalTime">8:20:29 AM local time</span>
+          </div>
+          <div class="contact-meta-item">
+            <span class="contact-meta-label">Available / Open</span>
+            <span class="contact-meta-value">Freelance, Collaborations</span>
+          </div>
         </div>
       </div>
 
-      <span class="yt-platform">TIKTOK</span>
-    </div>
-  </a>
+      <div class="end-progress-track" id="endProgressTrack" aria-hidden="true">
+        <div class="end-progress-bar" id="endProgressBar"></div>
+      </div>
+    </section>
 
-  <!-- TikTok Posts row -->
-  <div class="yt-row">
-    <button class="yt-nav yt-prev" type="button" aria-label="Previous">‹</button>
-
-    <div class="yt-scroll" id="ttScroll">
-      <!-- Use your own thumbnail images -->
-
-      <a class="yt-card yt-card--tiktok" href="https://www.tiktok.com/@dvedae/video/7602420514933591314" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" src="imagecard/righthere.jpeg" alt="TikTok video 1">
-        <span class="yt-play">▶</span>
-      </a>
-
-      <a class="yt-card yt-card--tiktok" href="https://www.tiktok.com/@dvedae/video/7540599511039659282" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" src="imagecard/takeyourmaskoff.jpg" alt="TikTok video 1">
-        <span class="yt-play">▶</span>
-      </a>
-
-      <a class="yt-card yt-card--tiktok" href="https://www.tiktok.com/@dvedae/video/7463120812296457480" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" src="imagecard/stillwithyou.jpeg" alt="TikTok video 2">
-        <span class="yt-play">▶</span>
-      </a>
-
-      <a class="yt-card yt-card--tiktok" href="https://www.tiktok.com/@dvedae/video/7458090839982492946?is_from_webapp=1&sender_device=pc&web_id=7595983829019379207" target="_blank" rel="noreferrer">
-        <img class="yt-thumb" src="imagecard/newjeans.jpg" alt="TikTok video 3">
-        <span class="yt-play">▶</span>
-      </a>
-    </div>
-
-    <button class="yt-nav yt-next" type="button" aria-label="Next">›</button>
-  </div>
-</section>
-
-<div class="section-sep"></div>
-
-<!-- About this Bitch -->
-    <section class="about">
-  <h1>Profile</h1>
-  <p>
-    Hello, I’m Dved. My legal name is Jerson Dave. I have 5 years of editing experience based in the Philippines. 
-    I work with several clients in the Philippines, creating engaging visual content for 
-    brands, businesses, and digital platforms.
-  </p>
-</section>
-
-<div class="section-sep"></div>
-
-    <!-- Contact -->
-<section class="cta">
-  <h2>Let’s Start Working</h2>
-
-  <p class="cta-sub">Email Me Directly</p>
-  <p class="email-line">
-    <a href="mailto:dvedmail@gmail.com">dvedmailaep@gmail.com</a>
-  </p>
-
-  <form class="simple-form" id="contactForm"
-        action="https://formspree.io/f/YOUR_REAL_ID"
-        method="POST">
-
-    <input type="text" name="name" placeholder="Your Name" required />
-    <input type="email" name="email" placeholder="Your Email" required />
-    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-
-    <button type="submit">Submit Message</button>
-    <p class="hint" id="formHint" aria-live="polite"></p>
-  </form>
-</section>
-
-
-
-    <footer class="footer">
-      <p>© <span id="year"></span> Dved · Portfolio Files</p>
+        <div class="footer-end-wrap" id="footerEndWrap" aria-hidden="true">
+          <div class="footer-end-wrap-inner">
+    <!-- Band 3: End -->
+    <section class="footer-band end-band" aria-label="Closing note">
+      <div class="footer-band-inner end-band-inner">
+        <p class="end-heading">Thank You for Visiting my PortFolio!!</p>
+        <p class="end-credit">Ui Designed by dved Using Figma</p>
+      </div>
+    </section>
+          </div>
+        </div>
+      </div>
     </footer>
-  </main>
-
-  <!-- Video Popup Modal -->
-<div class="video-modal" id="videoModal">
-  <div class="video-content">
-    <button class="close-btn" id="closeModal">✕</button>
-    <div id="videoContainer"></div>
   </div>
 
-  <!-- OUTSIDE video-content -->
-  <div class="made-with" id="madeWithBar">
-    <span id="madeWithText">Made with</span>
-    <img id="madeWithLogo" alt="">
+  <!-- ========================================================
+       CINEMA VIDEO MODAL PLAYER
+       ======================================================== -->
+  <dialog id="videoModal" class="video-cinema-dialog" closedby="any" aria-modal="true"
+    aria-labelledby="modalVideoTitle">
+    <div class="cinema-dialog-content">
+      <h3 id="modalVideoTitle" class="sr-only">Video Showcase</h3>
+      <p id="modalVideoMeta" class="sr-only"></p>
+      <div class="cinema-video-wrapper">
+        <!-- Video Loading Screen Overlay -->
+        <div class="cinema-loader is-active" id="cinemaLoader" aria-live="polite" aria-busy="true">
+          <div class="cinema-loader-card">
+            <progress class="loading-spinner cinema-spinner" aria-label="Loading video"></progress>
+            <p class="cinema-loader-error" id="cinemaLoaderError" hidden></p>
+          </div>
+        </div>
+
+        <video id="modalVideoPlayer" loop playsinline preload="none" oncontextmenu="return false;">
+          Your browser does not support HTML5 video.
+        </video>
+
+        <!-- Close Button (Top-Right) -->
+        <button type="button" class="cinema-close-btn" id="modalCloseBtn" aria-label="Close video player">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Play/Pause Flash Feedback -->
+        <div class="cinema-play-feedback" id="cinemaPlayFeedback" aria-hidden="true">
+          <svg class="feedback-icon feedback-play" width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+          </svg>
+          <svg class="feedback-icon feedback-pause" width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+        </div>
+
+        <!-- Custom Video Controls Overlay (Photo 1 & Photo 2) -->
+        <div class="cinema-controls" id="cinemaControls">
+          <!-- Bottom Right Floating Controls: Fullscreen & Volume -->
+          <div class="cinema-actions-row">
+            <!-- Fullscreen Button -->
+            <button type="button" class="cinema-btn cinema-fullscreen-btn" id="cinemaFullscreenBtn"
+              aria-label="Toggle Fullscreen">
+              <svg class="icon-fullscreen" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+              </svg>
+              <svg class="icon-exit-fullscreen" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true" style="display:none;">
+                <path d="M4 14h6m0 0v6m0-6L3 21m17-7h-6m0 0v6m0-6l7 7M10 10H4m6 0V4m0 6L3 3m11 7h6m-6 0V4m0 6l7-7" />
+              </svg>
+            </button>
+
+            <!-- Volume / Mute Button -->
+            <button type="button" class="cinema-btn cinema-volume-btn" id="cinemaVolumeBtn"
+              aria-label="Mute / Unmute Audio">
+              <svg class="icon-volume" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"
+                aria-hidden="true">
+                <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" />
+              </svg>
+              <svg class="icon-muted" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+                style="display:none;">
+                <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                <line x1="23" y1="9" x2="17" y2="15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="17" y1="9" x2="23" y2="15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Bottom Timeline Container with Floating Time Tooltip (Photo 2) -->
+          <div class="cinema-timeline-container" id="cinemaTimelineContainer">
+            <!-- Floating Time Tooltip: follows cursor horizontally -->
+            <div class="cinema-time-tooltip" id="cinemaTimeTooltip" aria-hidden="true">
+              <span id="cinemaTimeText">0:00 / 0:00</span>
+            </div>
+
+            <!-- Progress Track -->
+            <div class="cinema-timeline-track" id="cinemaTimelineTrack">
+              <div class="timeline-hover-bar" id="timelineHoverBar"></div>
+              <div class="timeline-played-bar" id="timelinePlayedBar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Social Profile Hover Preview -->
+  <div id="socialProfilePreview" class="social-profile-preview" aria-hidden="true">
+    <img id="socialProfilePreviewImg" src="assets/images/discord-profile-mini.png"
+      alt="Discord profile preview for dved (davidkindahomeless)"
+      class="social-profile-preview-img" draggable="false" oncontextmenu="return false;">
   </div>
-</div>
 
+  <!-- Email Hover Action Tooltip -->
+  <div id="emailCursorTooltip" class="email-cursor-tooltip" aria-hidden="true">
+    <div class="email-tooltip-inner">
+      <div class="email-tooltip-hints">
+        <span class="email-tooltip-hint">
+          <span class="email-tooltip-sizer" aria-hidden="true">Left Click</span>
+          <span class="email-tooltip-text" id="emailHintLeft">Left Click</span>
+        </span>
+        <span class="email-tooltip-hint-spacer" aria-hidden="true"></span>
+        <span class="email-tooltip-hint">
+          <span class="email-tooltip-sizer" aria-hidden="true">Right Click</span>
+          <span class="email-tooltip-text" id="emailHintRight">Right Click</span>
+        </span>
+      </div>
+      <div class="email-tooltip-bubble">
+        <span class="email-tooltip-action">
+          <span class="email-tooltip-sizer" aria-hidden="true">Direct Mail</span>
+          <span class="email-tooltip-text" id="emailActionLeft">Direct Mail</span>
+        </span>
+        <span class="email-tooltip-divider" aria-hidden="true"></span>
+        <span class="email-tooltip-action">
+          <span class="email-tooltip-sizer" aria-hidden="true">Copy Text</span>
+          <span class="email-tooltip-text" id="emailActionRight">Copy Text</span>
+        </span>
+      </div>
+    </div>
+  </div>
 
+  <!-- ========================================================
+       MINECRAFT EASTER EGG ACHIEVEMENT TOAST
+       ======================================================== -->
+  <div id="minecraftToast" class="minecraft-toast" role="status" aria-live="polite" aria-hidden="true">
+    <img src="assets/images/achievement.png" alt="Minecraft Achievement Get!" class="minecraft-toast-img"
+      draggable="false" oncontextmenu="return false;">
+  </div>
 
-  <script src="dved.js"></script>
+  <script src="main.js"></script>
 </body>
+
 </html>
